@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Aniket Singh 👋
 
-<!--
-**Aniket-Singh10/Aniket-Singh10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE (AI/ML) Student at VIT Bhopal  
+💻 Learning DSA with C++ & Java  
+🚀 Exploring AI/ML  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- C++ (Learning)
+- Java (Learning)
+- Python (Basics)
+- Git & GitHub  
+
+---
+
+## 🎯 Goals
+- Master Data Structures & Algorithms  
+- Build AI/ML projects  
+- Crack top MNCs  
+
+---
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/aniket-singh-4b9a67371/?skipRedirect=true
