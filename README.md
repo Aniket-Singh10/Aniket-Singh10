@@ -7,10 +7,12 @@
 ---
 
 ## 🔧 Skills
-- C++ (Learning)
-- Java (Learning)
+- C++ (Intermidiate) + OOPS
+- Java (Intermediate)
 - Python (Basics)
-- Git & GitHub  
+- HTML
+- CSS
+- Git & GitHub
 
 ---
 
@@ -22,4 +24,4 @@
 ---
 
 ## 📫 Connect with me
-- LinkedIn: https://www.linkedin.com/in/aniket-singh-4b9a67371/?skipRedirect=true
+- LinkedIn: https://www.linkedin.com/in/aniket-singh-4b9a67371/?skipRedirect=true  
